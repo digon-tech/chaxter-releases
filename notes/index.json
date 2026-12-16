@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "tag": "v0.24.0",
+      "version": "0.24.0",
+      "pub_date": "2026-12-16T10:32:49.354Z",
+      "notes": "notes/v0.24.0.md",
+      "summary": "A new «Chiedi» panel lets you browse, filter and pick GPU offers from both provider catalogs without leaving the console.",
+      "ai": true,
+      "prompt_sha": "5e65ac89f7d91c60b7e5c4f6e4bb47d886c8f1ee"
+    },
+    {
       "tag": "v0.23.0",
       "version": "0.23.0",
       "pub_date": "2026-12-13T17:51:46.677Z",
