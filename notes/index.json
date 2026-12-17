@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "tag": "v0.25.0",
+      "version": "0.25.0",
+      "pub_date": "2026-12-17T09:58:21.685Z",
+      "notes": "notes/v0.25.0.md",
+      "summary": "The console gains a Models area where you can watch usage, set per-person limits and configure and start the machine a model runs on.",
+      "ai": true,
+      "prompt_sha": "5e65ac89f7d91c60b7e5c4f6e4bb47d886c8f1ee"
+    },
+    {
       "tag": "v0.24.0",
       "version": "0.24.0",
       "pub_date": "2026-12-16T10:32:49.354Z",
