@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "tag": "v0.26.0",
+      "version": "0.26.0",
+      "pub_date": "2026-12-21T22:36:53.230Z",
+      "notes": "notes/v0.26.0.md",
+      "summary": "A model can now run on several machines at once, and a new Costi page shows what each company and person spends.",
+      "ai": true,
+      "prompt_sha": "5e65ac89f7d91c60b7e5c4f6e4bb47d886c8f1ee"
+    },
+    {
       "tag": "v0.25.0",
       "version": "0.25.0",
       "pub_date": "2026-12-17T09:58:21.685Z",
