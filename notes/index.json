@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "tag": "v0.29.0",
+      "version": "0.29.0",
+      "pub_date": "2026-12-23T13:54:23.768Z",
+      "notes": "notes/v0.29.0.md",
+      "summary": "You can now continue a conversation with a different agent and undo the switch if you change your mind.",
+      "ai": true,
+      "prompt_sha": "db80db21f8c9f88b38bbaf877e352da8bc967494"
+    },
+    {
       "tag": "v0.28.0",
       "version": "0.28.0",
       "pub_date": "2026-12-22T23:23:04.357Z",
