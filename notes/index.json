@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "tag": "v0.30.0",
+      "version": "0.30.0",
+      "pub_date": "2026-12-24T18:49:53.297Z",
+      "notes": "notes/v0.30.0.md",
+      "summary": "You can now add, try out and replace a model from one screen, with chats on a replaced model moving to its successor.",
+      "ai": true,
+      "prompt_sha": "db80db21f8c9f88b38bbaf877e352da8bc967494"
+    },
+    {
       "tag": "v0.29.0",
       "version": "0.29.0",
       "pub_date": "2026-12-23T13:54:23.768Z",
